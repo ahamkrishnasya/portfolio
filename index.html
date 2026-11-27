@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="nocturne-gold">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Krishna Gupta — Full-Stack Software Engineer (.NET Core, Angular, SQL Server). Open to remote roles and custom software consulting across stacks and time zones."
+  />
+  <title>Krishna Gupta — Full-Stack Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    /* ========================================================================
+       17-Theme Studio Variables
+       ======================================================================== */
+    :root,
+    [data-theme="nocturne-gold"] {
+      --bg: #090d16; --panel: rgba(15, 22, 38, 0.84); --panel-solid: #0f1626;
+      --text: #f8fafc; --muted: #94a3b8; --accent: #e2c07d; --accent-ink: #090d16;
+      --teal: #2dd4bf; --border: rgba(226, 192, 125, 0.22); --grid: rgba(148, 163, 184, 0.07);
+    }
+    [data-theme="cartographic-light"] {
+      --bg: #f6f3eb; --panel: rgba(255, 253, 248, 0.92); --panel-solid: #fffdf8;
+      --text: #142621; --muted: #4b5e57; --accent: #c2593f; --accent-ink: #ffffff;
+      --teal: #0f766e; --border: rgba(20, 38, 33, 0.16); --grid: rgba(20, 38, 33, 0.06);
+    }
+    [data-theme="aurora-borealis"] {
+      --bg: #050d12; --panel: rgba(10, 24, 30, 0.84); --panel-solid: #0a181e;
+      --text: #ecfeff; --muted: #86efac; --accent: #34d399; --accent-ink: #05130e;
+      --teal: #38bdf8; --border: rgba(52, 211, 153, 0.26); --grid: rgba(56, 189, 248, 0.06);
+    }
+    [data-theme="tectonic-magma"] {
+      --bg: #120907; --panel: rgba(28, 14, 11, 0.86); --panel-solid: #1c0e0b;
+      --text: #fff7ed; --muted: #fdba74; --accent: #f97316; --accent-ink: #120907;
+      --teal: #fbbf24; --border: rgba(249, 115, 22, 0.28); --grid: rgba(249, 115, 22, 0.06);
+    }
+    [data-theme="oceanic-currents"] {
+      --bg: #04101c; --panel: rgba(8, 24, 42, 0.86); --panel-solid: #08182a;
+      --text: #f0f9ff; --muted: #7dd3fc; --accent: #06b6d4; --accent-ink: #04101c;
+      --teal: #2dd4bf; --border: rgba(6, 182, 212, 0.28); --grid: rgba(6, 182, 212, 0.07);
+    }
+    [data-theme="google-material"] {
+      --bg: #111318; --panel: rgba(24, 28, 36, 0.86); --panel-solid: #181c24;
+      --text: #f1f5f9; --muted: #9aa0a6; --accent: #4285f4; --accent-ink: #ffffff;
+      --teal: #34a853; --border: rgba(66, 133, 244, 0.28); --grid: rgba(66, 133, 244, 0.06);
+    }
+    [data-theme="microsoft-azure"] {
+      --bg: #07101f; --panel: rgba(12, 24, 44, 0.86); --panel-solid: #0c182c;
+      --text: #f0f6ff; --muted: #93b4d4; --accent: #0078d4; --accent-ink: #ffffff;
+      --teal: #50e6ff; --border: rgba(80, 230, 255, 0.24); --grid: rgba(0, 120, 212, 0.08);
+    }
+    [data-theme="amazon-aws"] {
+      --bg: #0d1117; --panel: rgba(22, 27, 34, 0.88); --panel-solid: #161b22;
+      --text: #f0f6fc; --muted: #8b949e; --accent: #ff9900; --accent-ink: #0d1117;
+      --teal: #38bdf8; --border: rgba(255, 153, 0, 0.26); --grid: rgba(255, 153, 0, 0.05);
+    }
+    [data-theme="apple-obsidian"] {
+      --bg: #09090b; --panel: rgba(24, 24, 27, 0.84); --panel-solid: #18181b;
+      --text: #fafafa; --muted: #a1a1aa; --accent: #e4e4e7; --accent-ink: #09090b;
+      --teal: #38bdf8; --border: rgba(255, 255, 255, 0.14); --grid: rgba(255, 255, 255, 0.04);
+    }
+    [data-theme="meta-horizon"] {
+      --bg: #080d1a; --panel: rgba(16, 24, 43, 0.86); --panel-solid: #10182b;
+      --text: #f8fafc; --muted: #94a3b8; --accent: #0668e1; --accent-ink: #ffffff;
+      --teal: #00c2ff; --border: rgba(0, 194, 255, 0.24); --grid: rgba(6, 104, 225, 0.07);
+    }
+    [data-theme="netflix-cinema"] {
+      --bg: #0c090a; --panel: rgba(24, 16, 18, 0.88); --panel-solid: #181012;
+      --text: #fafafa; --muted: #a3a3a3; --accent: #e50914; --accent-ink: #ffffff;
+      --teal: #f59e0b; --border: rgba(229, 9, 20, 0.28); --grid: rgba(229, 9, 20, 0.06);
+    }
+    [data-theme="spotify-dark"] {
+      --bg: #09110d; --panel: rgba(16, 28, 22, 0.86); --panel-solid: #101c16;
+      --text: #f0fdf4; --muted: #86efac; --accent: #1db954; --accent-ink: #06130b;
+      --teal: #2dd4bf; --border: rgba(29, 185, 84, 0.28); --grid: rgba(29, 185, 84, 0.06);
+    }
+    [data-theme="tcs-enterprise"] {
+      --bg: #080e1a; --panel: rgba(14, 22, 39, 0.86); --panel-solid: #0e1627;
+      --text: #f8fafc; --muted: #94a3b8; --accent: #3b82f6; --accent-ink: #ffffff;
+      --teal: #ec4899; --border: rgba(59, 130, 246, 0.26); --grid: rgba(59, 130, 246, 0.06);
+    }
+    [data-theme="infosys-cobalt"] {
+      --bg: #061021; --panel: rgba(12, 24, 48, 0.86); --panel-solid: #0c1830;
+      --text: #f8fafc; --muted: #93c5fd; --accent: #007cc3; --accent-ink: #ffffff;
+      --teal: #38bdf8; --border: rgba(0, 124, 195, 0.3); --grid: rgba(56, 189, 248, 0.06);
+    }
+    [data-theme="wipro-spectrum"] {
+      --bg: #0c0a18; --panel: rgba(22, 18, 42, 0.86); --panel-solid: #16122a;
+      --text: #faf5ff; --muted: #c4b5fd; --accent: #a855f7; --accent-ink: #ffffff;
+      --teal: #2dd4bf; --border: rgba(168, 85, 247, 0.28); --grid: rgba(168, 85, 247, 0.06);
+    }
+    [data-theme="capgemini-ace"] {
+      --bg: #07121e; --panel: rgba(12, 26, 42, 0.86); --panel-solid: #0c1a2a;
+      --text: #f0f9ff; --muted: #7dd3fc; --accent: #0070ad; --accent-ink: #ffffff;
+      --teal: #12abdb; --border: rgba(18, 171, 219, 0.28); --grid: rgba(18, 171, 219, 0.06);
+    }
+    [data-theme="accenture-violet"] {
+      --bg: #0d0814; --panel: rgba(23, 14, 36, 0.86); --panel-solid: #170e24;
+      --text: #faf5ff; --muted: #d8b4fe; --accent: #a100ff; --accent-ink: #ffffff;
+      --teal: #38bdf8; --border: rgba(161, 0, 255, 0.28); --grid: rgba(161, 0, 255, 0.06);
+    }
+
+    /* ========================================================================
+       Base, Parallax Topographic Grid & Natural Phenomena Canvas
+       ======================================================================== */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .topo-bg {
+      position: fixed; inset: -40px; z-index: 0; pointer-events: none;
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cpath d='M0 65 Q65 20 130 65 T260 65 M0 130 Q65 85 130 130 T260 130 M0 195 Q65 150 130 195 T260 195' fill='none' stroke='%2394a3b8' stroke-opacity='0.08' stroke-width='1'/%3E%3C/svg%3E"),
+        linear-gradient(to right, var(--grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+      background-size: 260px 260px, 56px 56px, 56px 56px;
+      transform: translate3d(var(--px, 0px), var(--py, 0px), 0);
+      transition: transform 0.12s ease-out;
+    }
+    #phenomenaCanvas {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      z-index: 0; pointer-events: none; opacity: 0.65;
+    }
+    main, footer { position: relative; z-index: 1; }
+    h1, h2, h3 { font-family: "Space Grotesk", system-ui, sans-serif; }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+    .skip-link {
+      position: absolute; left: -9999px; top: 0; background: var(--accent);
+      color: var(--accent-ink); font-weight: 700; padding: 0.6rem 1rem; z-index: 1000;
+    }
+    .skip-link:focus { left: 1rem; top: 1rem; border-radius: 8px; }
+    .container { width: min(100% - 2rem, 1140px); margin-inline: auto; }
+    .section { padding: 3.5rem 0; }
+    .section-header { margin-bottom: 1.4rem; }
+    .section-header h2 { margin: 0.2rem 0 0.3rem; font-size: clamp(1.5rem, 2.5vw, 2rem); }
+    .section-subtitle { margin: 0; color: var(--muted); }
+    .mono-tag {
+      margin: 0; font-family: "JetBrains Mono", monospace; font-size: 0.76rem;
+      letter-spacing: 0.05em; color: var(--accent);
+    }
+    .mono-pill {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      font-family: "JetBrains Mono", monospace; font-size: 0.72rem;
+      padding: 0.24rem 0.6rem; border-radius: 999px;
+      border: 1px solid var(--border); color: var(--accent); white-space: nowrap;
+    }
+    .pill-teal { color: var(--teal); border-color: rgba(45, 212, 191, 0.35); }
+
+    /* ========================================================================
+       Header, Dual Clocks (Local + UTC) & Theme Studio
+       ======================================================================== */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 64px; gap: 0.75rem; flex-wrap: wrap; padding: 0.45rem 0;
+    }
+    .brand-group { display: flex; align-items: center; gap: 0.55rem; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 0.55rem;
+      background: transparent; border: 0; color: var(--text);
+      font-family: "Space Grotesk", sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; padding: 0;
+    }
+    .brand-mark {
+      display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px;
+      font-family: "JetBrains Mono", monospace; font-size: 0.82rem;
+      border: 1px solid var(--accent); color: var(--accent);
+    }
+    .easter-badge {
+      font-family: "JetBrains Mono", monospace; font-size: 0.68rem;
+      padding: 0.16rem 0.5rem; border-radius: 999px;
+      background: var(--teal); color: #061316; font-weight: 700;
+    }
+    .telemetry-bar { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .theme-select {
+      background: var(--panel-solid); color: var(--text);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 0.32rem 0.75rem; font-family: "JetBrains Mono", monospace;
+      font-size: 0.74rem; cursor: pointer;
+    }
+    .primary-nav ul { display: flex; list-style: none; margin: 0; padding: 0; gap: 1rem; }
+    .primary-nav a { color: var(--muted); font-size: 0.88rem; font-weight: 600; }
+    .primary-nav a:hover { color: var(--text); text-decoration: none; }
+    .nav-toggle {
+      display: none; flex-direction: column; gap: 5px; background: transparent;
+      border: 1px solid var(--border); border-radius: 8px; padding: 0.42rem 0.52rem; cursor: pointer;
+    }
+    .nav-toggle-bar { width: 18px; height: 2px; background: var(--text); }
+
+    /* ========================================================================
+       Hero & Command Console
+       ======================================================================== */
+    .hero { padding: 3.75rem 0 3.25rem; border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.95fr; gap: 2rem; align-items: start; }
+    .hero h1 {
+      margin: 0.35rem 0 0.6rem; font-size: clamp(2.2rem, 4.5vw, 3.25rem);
+      line-height: 1.12; color: var(--accent);
+    }
+    .headline { margin: 0 0 1.25rem; color: var(--muted); font-size: 1rem; }
+    .headline strong { color: var(--text); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.15rem; }
+    .quick-explore { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .explore-chip {
+      background: var(--panel); border: 1px solid var(--border); color: var(--teal);
+      font-family: "JetBrains Mono", monospace; font-size: 0.72rem;
+      padding: 0.3rem 0.62rem; border-radius: 8px; cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.1s ease;
+    }
+    .explore-chip:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+
+    .console-card {
+      background: var(--panel); backdrop-filter: blur(12px);
+      border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+    }
+    .console-header {
+      display: flex; align-items: center; gap: 0.6rem;
+      padding: 0.65rem 1rem; border-bottom: 1px solid var(--border);
+    }
+    .console-dots { display: flex; gap: 0.4rem; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; }
+    .dot.red { background: #ef4444; }
+    .dot.gold { background: var(--accent); }
+    .dot.teal { background: var(--teal); }
+    .console-title { font-family: "JetBrains Mono", monospace; font-size: 0.76rem; color: var(--muted); }
+    .console-output {
+      padding: 0.85rem 1rem; min-height: 180px; max-height: 235px;
+      overflow-y: auto; font-family: "JetBrains Mono", monospace; font-size: 0.78rem;
+    }
+    .cmd-line { margin: 0 0 0.45rem; }
+    .cmd-prefix { color: var(--teal); font-weight: 700; margin-right: 0.35rem; }
+    .console-input-row {
+      display: flex; align-items: center; gap: 0.5rem;
+      padding: 0.65rem 1rem; border-top: 1px solid var(--border);
+    }
+    .console-input-row input {
+      flex: 1; background: transparent; border: 0; color: var(--text);
+      font-family: "JetBrains Mono", monospace; font-size: 0.8rem; outline: none;
+    }
+    .btn-run {
+      background: var(--accent); color: var(--accent-ink); border: 0;
+      border-radius: 6px; padding: 0.32rem 0.72rem;
+      font-family: "JetBrains Mono", monospace; font-size: 0.74rem; font-weight: 700; cursor: pointer;
+    }
+
+    /* ========================================================================
+       Buttons, Cards, Filters & Skill Matrix
+       ======================================================================== */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 0.58rem 1rem; border-radius: 8px; font-size: 0.86rem; font-weight: 700;
+      font-family: inherit; cursor: pointer; border: 1px solid transparent;
+    }
+    .btn:hover { text-decoration: none; }
+    .btn:active { transform: translateY(1px); }
+    .btn-accent { background: var(--accent); color: var(--accent-ink); }
+    .btn-outline { background: var(--panel); color: var(--text); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--accent); }
+    .btn-ghost { background: transparent; color: var(--muted); border-color: var(--border); }
+    .btn-ghost:hover { color: var(--text); }
+
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; }
+    .glass-card {
+      background: var(--panel); backdrop-filter: blur(12px);
+      border: 1px solid var(--border); border-radius: 12px; padding: 1.35rem;
+      display: flex; flex-direction: column; gap: 0.65rem;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .glass-card.is-highlighted { border-color: var(--teal); box-shadow: 0 0 0 1px var(--teal); }
+    .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 0.65rem; }
+    .glass-card h3 { margin: 0; font-size: 1.06rem; }
+    .org { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.9rem; }
+    .card-body { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .project-card { cursor: pointer; }
+    .project-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .project-card[hidden] { display: none; }
+    .inspect-cue { margin-top: auto; padding-top: 0.45rem; font-family: "JetBrains Mono", monospace; font-size: 0.76rem; color: var(--accent); }
+
+    .projects-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .filter-btn {
+      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 999px; padding: 0.4rem 0.9rem;
+      font-family: "JetBrains Mono", monospace; font-size: 0.76rem; cursor: pointer;
+    }
+    .filter-btn.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+
+    .skill-status-bar {
+      background: var(--panel); border: 1px solid var(--border); border-left: 3px solid var(--teal);
+      border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 1.25rem;
+      font-family: "JetBrains Mono", monospace; font-size: 0.8rem; color: var(--teal);
+    }
+    .skill-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .skill-pill {
+      background: color-mix(in srgb, var(--bg) 60%, transparent);
+      border: 1px solid var(--border); color: var(--text);
+      font-family: "JetBrains Mono", monospace; font-size: 0.76rem;
+      padding: 0.3rem 0.6rem; border-radius: 6px; cursor: pointer;
+    }
+    .skill-pill:hover, .skill-pill.active { border-color: var(--teal); color: var(--teal); }
+
+    /* ========================================================================
+       Direct Response Contact Form & Modal
+       ======================================================================== */
+    .contact-form { display: grid; gap: 0.85rem; margin-top: 1rem; }
+    .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.85rem; }
+    .field { display: flex; flex-direction: column; gap: 0.3rem; }
+    .field label { font-family: "JetBrains Mono", monospace; font-size: 0.76rem; color: var(--muted); }
+    .field input, .field select, .field textarea {
+      background: color-mix(in srgb, var(--bg) 65%, transparent);
+      border: 1px solid var(--border); border-radius: 8px;
+      color: var(--text); font-family: inherit; font-size: 0.9rem; padding: 0.58rem 0.75rem;
+    }
+    .form-notice { min-height: 1.35rem; margin: 0.4rem 0 0; font-family: "JetBrains Mono", monospace; font-size: 0.8rem; color: var(--teal); }
+
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.68); backdrop-filter: blur(4px); z-index: 200; }
+    .inspector-modal {
+      position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      width: min(94vw, 540px); max-height: 88vh; overflow-y: auto;
+      background: var(--panel-solid); border: 1px solid var(--border); border-radius: 14px;
+      padding: 1.65rem; z-index: 210; display: flex; flex-direction: column; gap: 1rem;
+    }
+    .inspector-modal[hidden], .modal-backdrop[hidden] { display: none; }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; }
+    .modal-close {
+      background: transparent; border: 1px solid var(--border); color: var(--text);
+      border-radius: 8px; width: 34px; height: 34px; font-size: 1.25rem; cursor: pointer;
+    }
+    .flow-diagram { display: flex; flex-direction: column; gap: 0.4rem; }
+    .flow-node {
+      background: color-mix(in srgb, var(--bg) 65%, transparent);
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 0.5rem 0.75rem; font-family: "JetBrains Mono", monospace; font-size: 0.76rem;
+    }
+    .flow-arrow { text-align: center; color: var(--teal); font-family: "JetBrains Mono", monospace; font-size: 0.78rem; }
+
+    .particle {
+      position: fixed; width: 7px; height: 7px; border-radius: 50%;
+      pointer-events: none; z-index: 999; animation: burst 650ms ease-out forwards;
+    }
+    @keyframes burst {
+      0% { transform: translate(0, 0) scale(1); opacity: 1; }
+      100% { transform: translate(var(--tx), var(--ty)) scale(0.2); opacity: 0; }
+    }
+
+    .site-footer { border-top: 1px solid var(--border); padding: 1.75rem 0; color: var(--muted); font-size: 0.88rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+    .footer-inner p { margin: 0; }
+    .footer-links { display: flex; gap: 1rem; }
+
+    @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 780px) {
+      .nav-toggle { display: inline-flex; }
+      .primary-nav {
+        display: none; position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--panel-solid); border-bottom: 1px solid var(--border); padding: 1rem;
+      }
+      .primary-nav.open { display: block; }
+      .primary-nav ul { flex-direction: column; gap: 0.85rem; }
+    }
+    @media (max-width: 480px) {
+      .section { padding: 2.5rem 0; }
+      .hero { padding: 2.5rem 0 2.25rem; }
+      .header-inner { gap: 0.5rem; }
+      .telemetry-bar { width: 100%; justify-content: space-between; }
+      .theme-select { max-width: 150px; }
+      .console-output { min-height: 140px; max-height: 190px; }
+      .inspector-modal { padding: 1.15rem; width: 95vw; }
+      .footer-inner { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topo-bg" id="topo-bg" aria-hidden="true"></div>
+  <canvas id="phenomenaCanvas" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <button id="brand-logo-btn" class="brand" type="button" aria-label="Krishna Gupta (click 5 times for Easter egg)">
+          <span class="brand-mark" aria-hidden="true">KG</span>
+          <span>Krishna Gupta</span>
+        </button>
+        <span id="easter-badge" class="easter-badge" hidden>EXPLORER MODE</span>
+      </div>
+
+      <div class="telemetry-bar">
+        <span id="local-clock" class="mono-pill pill-teal">--:--:-- LOCAL</span>
+        <span id="utc-clock" class="mono-pill">--:--:-- UTC</span>
+
+        <label for="theme-select" class="sr-only">Select theme</label>
+        <select id="theme-select" class="theme-select" aria-label="Theme Studio">
+          <option value="nocturne-gold">Nocturne Gold</option>
+          <option value="cartographic-light">Cartographic Light</option>
+          <option value="aurora-borealis">Aurora Borealis</option>
+          <option value="tectonic-magma">Tectonic Magma</option>
+          <option value="oceanic-currents">Oceanic Currents</option>
+          <option value="google-material">Google Material</option>
+          <option value="microsoft-azure">Microsoft Azure</option>
+          <option value="amazon-aws">Amazon AWS</option>
+          <option value="apple-obsidian">Apple Obsidian</option>
+          <option value="meta-horizon">Meta Horizon</option>
+          <option value="netflix-cinema">Netflix Cinema</option>
+          <option value="spotify-dark">Spotify Dark</option>
+          <option value="tcs-enterprise">TCS Enterprise</option>
+          <option value="infosys-cobalt">Infosys Cobalt</option>
+          <option value="wipro-spectrum">Wipro Spectrum</option>
+          <option value="capgemini-ace">Capgemini Ace</option>
+          <option value="accenture-violet">Accenture Violet</option>
+        </select>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div>
+          <p class="mono-tag">OPEN TO REMOTE ROLES &amp; CUSTOM SOFTWARE CONSULTING</p>
+          <h1>Krishna Gupta</h1>
+          <p class="headline">
+            Full-Stack Software Engineer (<strong>.NET Core</strong>, <strong>Angular</strong>, <strong>SQL Server</strong>) | Open to Remote Roles &amp; Custom Software Consulting Across Stacks &amp; Time Zones
+          </p>
+
+          <div class="hero-actions">
+            <button id="copy-email-btn" class="btn btn-accent" type="button" data-email="krishnagupta.kph.2001@gmail.com">
+              Copy Email
+            </button>
+            <a class="btn btn-ghost" href="https://github.com/ahamkrishnasya" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-ghost" href="https://leetcode.com/u/aham_krishnasya/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+          </div>
+
+          <div class="quick-explore" role="group" aria-label="Quick console commands">
+            <button class="explore-chip" type="button" data-cmd="whoami">&gt; whoami</button>
+            <button class="explore-chip" type="button" data-cmd="show_impact">&gt; show_impact</button>
+            <button class="explore-chip" type="button" data-cmd="stack_flexibility">&gt; stack_flexibility</button>
+            <button class="explore-chip" type="button" data-cmd="timezone_check">&gt; timezone_check</button>
+            <button class="explore-chip" type="button" data-cmd="projects">&gt; projects</button>
+            <button class="explore-chip" type="button" data-cmd="skills">&gt; skills</button>
+            <button class="explore-chip" type="button" data-cmd="theme --random">&gt; theme --random</button>
+            <button class="explore-chip" type="button" data-cmd="sudo_hire_krishna">&gt; sudo_hire_krishna</button>
+          </div>
+        </div>
+
+        <div class="console-card" aria-label="Interactive Command Console">
+          <div class="console-header">
+            <div class="console-dots" aria-hidden="true">
+              <span class="dot red"></span><span class="dot gold"></span><span class="dot teal"></span>
+            </div>
+            <span class="console-title">krishna@dev:~$</span>
+          </div>
+          <div id="console-output" class="console-output" aria-live="polite">
+            <p class="cmd-line"><span class="cmd-prefix">$</span> Console ready. Click a chip or type 'help'.</p>
+          </div>
+          <form id="console-form" class="console-input-row">
+            <label for="console-input" class="sr-only">Type a console command</label>
+            <span class="cmd-prefix" aria-hidden="true">$</span>
+            <input id="console-input" type="text" placeholder="Type whoami, show_impact, theme --random, clear..." autocomplete="off" spellcheck="false" />
+            <button class="btn-run" type="submit">Run</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="mono-tag">01 // PRODUCTION EXPERIENCE</p>
+          <h2>Experience</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="glass-card" data-skills="C#,.NET Core,ASP.NET Core,Web API,Angular,SQL Server,Azure DevOps,ServiceNow,Git">
+            <div class="card-top">
+              <div>
+                <h3>Software Engineer I — Intelegencia Analytics Pvt Ltd</h3>
+                <p class="org">US Healthcare &amp; Insurance Enterprise Ecosystem</p>
+              </div>
+              <span class="mono-pill pill-teal">Nov 2025 – Present</span>
+            </div>
+            <p class="card-body">
+              Production support, incident triage, root-cause analysis, bug fixes, and feature enhancements across 45+ live applications in a US healthcare &amp; insurance enterprise ecosystem (C#, .NET, ASP.NET Core / Web API, Angular, SQL Server, Azure DevOps, ServiceNow, Git).
+            </p>
+          </article>
+
+          <article class="glass-card" data-skills="C#,ASP.NET Core,Entity Framework Core,SQL Server,JavaScript,HTML5,CSS3,Bootstrap">
+            <div class="card-top">
+              <div>
+                <h3>Software Developer — Webcity Technologies LLP</h3>
+                <p class="org">Optical Retail &amp; Solar Manufacturing Clients</p>
+              </div>
+              <span class="mono-pill">Sep 2024 – Nov 2025</span>
+            </div>
+            <p class="card-body">
+              Built full-stack ERP &amp; CRM modules (including Excel product import pipelines and picker analytics dashboards) for an optical retail &amp; distribution client, and a QR-based goods scanning and tracking application for a solar manufacturing &amp; logistics client.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header projects-header">
+          <div>
+            <p class="mono-tag">02 // SYSTEM BLUEPRINTS</p>
+            <h2>Projects</h2>
+            <p class="section-subtitle">Click any project card to inspect its architecture.</p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="dotnet" aria-pressed="false">.NET &amp; Full-Stack</button>
+            <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation &amp; Tools</button>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="glass-card project-card" data-category="dotnet" data-project="ibms" data-skills="C#,ASP.NET Core,Entity Framework Core,Identity Core,SQL Server,Bootstrap" tabindex="0" role="button">
+            <div class="card-top">
+              <h3>Inventory and Billing Management System (IBMS)</h3>
+              <span class="mono-pill">.NET &amp; Full-Stack</span>
+            </div>
+            <p class="card-body">ASP.NET Core MVC, Entity Framework Core, Identity Framework Core, SQL Server, Bootstrap 5.3.8.</p>
+            <span class="inspect-cue">[ + Inspect Architecture ]</span>
+          </article>
+
+          <article class="glass-card project-card" data-category="dotnet" data-project="pms" data-skills="C#,.NET Core,ASP.NET Core,Entity Framework Core,.NET Aspire,PostgreSQL" tabindex="0" role="button">
+            <div class="card-top">
+              <h3>Property Management System (PMS-Monorepo)</h3>
+              <span class="mono-pill">.NET &amp; Full-Stack</span>
+            </div>
+            <p class="card-body">.NET Aspire, ASP.NET Core Minimal APIs, Entity Framework Core, PostgreSQL (strictly separate from IBMS).</p>
+            <span class="inspect-cue">[ + Inspect Architecture ]</span>
+          </article>
+
+          <article class="glass-card project-card" data-category="automation" data-project="job-pipeline" data-skills="Python,GitHub Actions,REST APIs,Git" tabindex="0" role="button">
+            <div class="card-top">
+              <h3>Automated Remote Job Intelligence Pipeline</h3>
+              <span class="mono-pill pill-teal">Automation &amp; Tools</span>
+            </div>
+            <p class="card-body">Python, SQLite deduplication, stack/language scoring, GitHub Actions cron scheduling, Telegram alerts.</p>
+            <span class="inspect-cue">[ + Inspect Architecture ]</span>
+          </article>
+
+          <article class="glass-card project-card" data-category="dotnet" data-project="courier" data-skills="C#,ASP.NET Core,Entity Framework Core,SQL Server" tabindex="0" role="button">
+            <div class="card-top">
+              <h3>Courier Delivery Management Web Application</h3>
+              <span class="mono-pill">.NET &amp; Full-Stack</span>
+            </div>
+            <p class="card-body">ASP.NET MVC, C#, Entity Framework, SQL Server.</p>
+            <span class="inspect-cue">[ + Inspect Architecture ]</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="mono-tag">03 // SKILL MATRIX</p>
+          <h2>Skills</h2>
+        </div>
+        <div id="skill-status-bar" class="skill-status-bar" role="status" aria-live="polite">
+          Click any skill chip to highlight matching experience &amp; projects.
+        </div>
+        <div class="cards-grid">
+          <article class="glass-card">
+            <h3>Backend &amp; .NET</h3>
+            <div class="skill-pills">
+              <button class="skill-pill" type="button" data-skill="C#">C#</button>
+              <button class="skill-pill" type="button" data-skill=".NET Core">.NET Core</button>
+              <button class="skill-pill" type="button" data-skill="ASP.NET Core">ASP.NET Core</button>
+              <button class="skill-pill" type="button" data-skill="Web API">Web API</button>
+              <button class="skill-pill" type="button" data-skill="Entity Framework Core">EF Core</button>
+              <button class="skill-pill" type="button" data-skill="Identity Core">Identity Core</button>
+              <button class="skill-pill" type="button" data-skill="REST APIs">REST APIs</button>
+            </div>
+          </article>
+          <article class="glass-card">
+            <h3>Frontend &amp; UI</h3>
+            <div class="skill-pills">
+              <button class="skill-pill" type="button" data-skill="Angular">Angular</button>
+              <button class="skill-pill" type="button" data-skill="TypeScript">TypeScript</button>
+              <button class="skill-pill" type="button" data-skill="JavaScript">JavaScript</button>
+              <button class="skill-pill" type="button" data-skill="HTML5">HTML5</button>
+              <button class="skill-pill" type="button" data-skill="CSS3">CSS3</button>
+              <button class="skill-pill" type="button" data-skill="Bootstrap">Bootstrap</button>
+            </div>
+          </article>
+          <article class="glass-card">
+            <h3>Data, Cloud &amp; DevOps</h3>
+            <div class="skill-pills">
+              <button class="skill-pill" type="button" data-skill="SQL Server">SQL Server</button>
+              <button class="skill-pill" type="button" data-skill="PostgreSQL">PostgreSQL</button>
+              <button class="skill-pill" type="button" data-skill=".NET Aspire">.NET Aspire</button>
+              <button class="skill-pill" type="button" data-skill="Azure DevOps">Azure DevOps</button>
+              <button class="skill-pill" type="button" data-skill="ServiceNow">ServiceNow</button>
+              <button class="skill-pill" type="button" data-skill="Git">Git</button>
+              <button class="skill-pill" type="button" data-skill="GitHub Actions">GitHub Actions</button>
+            </div>
+          </article>
+          <article class="glass-card">
+            <h3>Cross-Stack &amp; DSA</h3>
+            <div class="skill-pills">
+              <button class="skill-pill" type="button" data-skill="Python">Python</button>
+              <button class="skill-pill" type="button" data-skill="Java / Spring">Java / Spring</button>
+              <button class="skill-pill" type="button" data-skill="C# DSA">C# DSA</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="mono-tag">04 // ACADEMIC CREDENTIALS</p>
+          <h2>Education</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="glass-card">
+            <div class="card-top"><h3>MCA (Master of Computer Applications)</h3><span class="mono-pill">2026</span></div>
+            <p class="org">IGNOU</p>
+          </article>
+          <article class="glass-card">
+            <div class="card-top"><h3>BCA (Bachelor of Computer Application)</h3><span class="mono-pill">2022</span></div>
+            <p class="org">CSJMU Kanpur</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="glass-card">
+          <p class="mono-tag">05 // DIRECT RESPONSE &amp; INQUIRY</p>
+          <h2>Contact Krishna Gupta</h2>
+          <p class="section-subtitle">Submit an inquiry directly or open the Google Form.</p>
+
+          <form id="direct-contact-form" class="contact-form">
+            <div class="form-row">
+              <div class="field">
+                <label for="inq-name">Name</label>
+                <input id="inq-name" type="text" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="inq-email">Email</label>
+                <input id="inq-email" type="email" required placeholder="you@company.com" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="inq-type">Inquiry Type</label>
+              <select id="inq-type">
+                <option value="Remote Full-Stack Role">Remote Full-Stack Role</option>
+                <option value="Custom Software Consulting">Custom Software Consulting</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="inq-msg">Message</label>
+              <textarea id="inq-msg" rows="3" required placeholder="Project scope, role details, or timeline..."></textarea>
+            </div>
+            <div class="hero-actions" style="margin-bottom:0;">
+              <button class="btn btn-accent" type="submit">Send Inquiry</button>
+              <button id="copy-email-btn-contact" class="btn btn-outline" type="button" data-email="krishnagupta.kph.2001@gmail.com">Copy Email</button>
+            </div>
+            <p id="form-notice" class="form-notice" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Krishna Gupta</p>
+      <span id="cursor-coords" class="mono-tag" aria-hidden="true">LAT 26.45° | LON 80.33°</span>
+      <div class="footer-links">
+        <a href="https://github.com/ahamkrishnasya" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://leetcode.com/u/aham_krishnasya/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal-backdrop" class="modal-backdrop" hidden></div>
+  <div id="inspector-modal" class="inspector-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-header">
+      <span id="modal-badge" class="mono-pill pill-teal"></span>
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+    </div>
+    <h2 id="modal-title"></h2>
+    <p id="modal-desc" class="card-body"></p>
+    <div>
+      <p class="mono-tag" style="margin-bottom:0.5rem;">ARCHITECTURE FLOW</p>
+      <div id="modal-flow" class="flow-diagram"></div>
+    </div>
+    <div id="modal-stack" class="skill-pills"></div>
+    <a id="modal-github" class="btn btn-accent" href="https://github.com/ahamkrishnasya" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+
+  <script>
+    const GOOGLE_FORM_CONFIG = {
+      formId: "1FAIpQLSejre-bJjy7lsDa_Oj4S_lWua-1xoE27LqBQkzXk0wjiOkjgg",
+      viewUrl: "https://docs.google.com/forms/d/e/1FAIpQLSejre-bJjy7lsDa_Oj4S_lWua-1xoE27LqBQkzXk0wjiOkjgg/viewform",
+      entries: {
+        name: "entry.2005620554",
+        email: "entry.1045781291",
+        type: "entry.77953048",
+        message: "entry.839337160"
+      }
+    };
+
+    const PROJECTS = {
+      ibms: {
+        badge: ".NET & Full-Stack",
+        title: "Inventory and Billing Management System (IBMS)",
+        desc: "Full-stack billing, stock tracking, and role-based access control.",
+        flow: ["Identity Framework Core (RBAC)", "ASP.NET Core MVC", "Entity Framework Core + SQL Server", "Bootstrap 5.3.8 UI"],
+        stack: ["ASP.NET Core MVC", "EF Core", "Identity Core", "SQL Server", "Bootstrap 5.3.8"],
+        github: "https://github.com/ahamkrishnasya"
+      },
+      pms: {
+        badge: ".NET & Full-Stack",
+        title: "Property Management System (PMS-Monorepo)",
+        desc: "Cloud-native modular property and tenant platform (strictly separate from IBMS).",
+        flow: [".NET Aspire AppHost", "ASP.NET Core Minimal APIs", "Entity Framework Core", "PostgreSQL"],
+        stack: [".NET Aspire", "Minimal APIs", "EF Core", "PostgreSQL"],
+        github: "https://github.com/ahamkrishnasya"
+      },
+      "job-pipeline": {
+        badge: "Automation & Tools",
+        title: "Automated Remote Job Intelligence Pipeline",
+        desc: "Multi-board remote job scouting bot with deduplication and instant alerts.",
+        flow: ["GitHub Actions Cron", "Python Scraper", "SQLite Deduplication & Scoring", "Telegram Alerts"],
+        stack: ["Python", "SQLite", "GitHub Actions", "Telegram API"],
+        github: "https://github.com/ahamkrishnasya"
+      },
+      courier: {
+        badge: ".NET & Full-Stack",
+        title: "Courier Delivery Management Web Application",
+        desc: "Parcel dispatch, tracking workflow, and delivery status portal.",
+        flow: ["ASP.NET MVC", "Dispatch & Tracking", "Entity Framework", "SQL Server"],
+        stack: ["ASP.NET MVC", "C#", "Entity Framework", "SQL Server"],
+        github: "https://github.com/ahamkrishnasya"
+      }
+    };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("current-year").textContent = String(new Date().getFullYear());
+
+      // Dual Clock: Visitor System Local Time + UTC
+      const localClock = document.getElementById("local-clock");
+      const utcClock = document.getElementById("utc-clock");
+      const localTz = Intl.DateTimeFormat().resolvedOptions().timeZone || "LOCAL";
+      const tick = () => {
+        const now = new Date();
+        localClock.textContent = `${now.toLocaleTimeString([], { hour12: false })} ${localTz}`;
+        utcClock.textContent = `${now.toLocaleTimeString("en-GB", { timeZone: "UTC", hour12: false })} UTC`;
+      };
+      tick();
+      setInterval(tick, 1000);
+
+      // Theme Studio with localStorage
+      const themeSelect = document.getElementById("theme-select");
+      const savedTheme = localStorage.getItem("kg-theme");
+      if (savedTheme) {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+        themeSelect.value = savedTheme;
+      }
+      themeSelect.addEventListener("change", () => {
+        document.documentElement.setAttribute("data-theme", themeSelect.value);
+        localStorage.setItem("kg-theme", themeSelect.value);
+      });
+
+      // Mobile Nav
+      const navToggle = document.querySelector(".nav-toggle");
+      const primaryNav = document.getElementById("primary-nav");
+      navToggle.addEventListener("click", () => {
+        const open = primaryNav.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", String(open));
+      });
+
+      // Parallax & Network-Based Coordinates + Cursor Offset
+      const topoBg = document.getElementById("topo-bg");
+      let baseLat = 26.45;
+      let baseLon = 80.33;
+      fetch("https://ipapi.co/json/")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          if (d && typeof d.latitude === "number" && typeof d.longitude === "number") {
+            baseLat = d.latitude;
+            baseLon = d.longitude;
+            document.getElementById("cursor-coords").textContent = `LAT ${baseLat.toFixed(2)}° | LON ${baseLon.toFixed(2)}°`;
+          }
+        })
+        .catch(() => {});
+
+      document.addEventListener("mousemove", (e) => {
+        const px = ((e.clientX / window.innerWidth) - 0.5) * -18;
+        const py = ((e.clientY / window.innerHeight) - 0.5) * -18;
+        topoBg.style.setProperty("--px", `${px.toFixed(1)}px`);
+        topoBg.style.setProperty("--py", `${py.toFixed(1)}px`);
+        const lat = (baseLat + (0.5 - e.clientY / window.innerHeight) * 0.8).toFixed(2);
+        const lon = (baseLon + (e.clientX / window.innerWidth - 0.5) * 0.8).toFixed(2);
+        document.getElementById("cursor-coords").textContent = `LAT ${lat}° | LON ${lon}°`;
+      });
+
+      // Auto-Cycling Natural Phenomena Canvas (Aurora, Oceanic, Seismic) + Click Ripples
+      const canvas = document.getElementById("phenomenaCanvas");
+      const ctx = canvas.getContext("2d");
+      const ripples = [];
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+      window.addEventListener("resize", () => { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; });
+      document.addEventListener("click", (e) => ripples.push({ x: e.clientX, y: e.clientY, r: 4, alpha: 0.75 }));
+
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        let t = 0;
+        const colors = [
+          "rgba(45, 212, 191, 0.22)",
+          "rgba(249, 115, 22, 0.22)",
+          "rgba(56, 189, 248, 0.22)",
+          "rgba(226, 192, 125, 0.22)",
+          "rgba(168, 85, 247, 0.2)"
+        ];
+        const draw = () => {
+          ctx.clearRect(0, 0, w, h);
+          t += 0.014;
+          const phase = Math.floor(t / 6) % 5;
+          ctx.strokeStyle = colors[phase];
+          ctx.lineWidth = 1.5;
+          for (let y = h * 0.2; y < h * 0.85; y += 64) {
+            ctx.beginPath();
+            for (let x = 0; x <= w; x += 24) {
+              const wy = y + Math.sin(x * 0.008 + t + y * 0.01) * 26;
+              x === 0 ? ctx.moveTo(x, wy) : ctx.lineTo(x, wy);
+            }
+            ctx.stroke();
+          }
+          for (let i = ripples.length - 1; i >= 0; i--) {
+            const rp = ripples[i];
+            rp.r += 3.5; rp.alpha -= 0.018;
+            if (rp.alpha <= 0) { ripples.splice(i, 1); continue; }
+            ctx.beginPath(); ctx.arc(rp.x, rp.y, rp.r, 0, Math.PI * 2);
+            ctx.strokeStyle = `rgba(45, 212, 191, ${rp.alpha})`; ctx.stroke();
+          }
+          requestAnimationFrame(draw);
+        };
+        requestAnimationFrame(draw);
+      }
+
+      // Particle Burst + Copy Email
+      const spawnBurst = (el) => {
+        const rect = el.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2, cy = rect.top + rect.height / 2;
+        const colors = ["#e2c07d", "#2dd4bf", "#f59e0b", "#38bdf8"];
+        for (let i = 0; i < 14; i++) {
+          const p = document.createElement("span");
+          p.className = "particle";
+          const a = (Math.PI * 2 * i) / 14, d = 34 + Math.random() * 38;
+          p.style.left = `${cx}px`; p.style.top = `${cy}px`; p.style.background = colors[i % 4];
+          p.style.setProperty("--tx", `${Math.cos(a) * d}px`);
+          p.style.setProperty("--ty", `${Math.sin(a) * d}px`);
+          document.body.appendChild(p);
+          setTimeout(() => p.remove(), 700);
+        }
+      };
+      ["copy-email-btn", "copy-email-btn-contact"].forEach((id) => {
+        const btn = document.getElementById(id);
+        const orig = btn.textContent;
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(btn.dataset.email);
+            btn.textContent = "Copied! 🚀";
+            spawnBurst(btn);
+            setTimeout(() => (btn.textContent = orig), 2200);
+          } catch { btn.textContent = btn.dataset.email; }
+        });
+      });
+
+      // 5-Click KG Easter Egg
+      let clicks = 0;
+      const brandBtn = document.getElementById("brand-logo-btn");
+      brandBtn.addEventListener("click", () => {
+        if (++clicks === 5) {
+          clicks = 0;
+          document.getElementById("easter-badge").hidden = false;
+          spawnBurst(brandBtn);
+        }
+      });
+
+      // Command Console (Auto-type + 5s Scroll)
+      const consoleOut = document.getElementById("console-output");
+      const consoleInput = document.getElementById("console-input");
+      let scrollTimer = null;
+      const CMDS = {
+        whoami: { text: "Krishna Gupta — Full-Stack Software Engineer (.NET Core, Angular, SQL Server).", target: "#experience" },
+        show_impact: { text: "45+ live US healthcare/insurance apps at Intelegencia + ERP/CRM & QR tracking at Webcity.", target: "#experience" },
+        stack_flexibility: { text: "C#, .NET Core, Angular, SQL Server, PostgreSQL, .NET Aspire, Python, Java/Spring.", target: "#skills" },
+        timezone_check: { text: `Your local timezone: ${localTz}. Flexible overlap across IST, EU, and US hours.`, target: "#top" },
+        projects: { text: "IBMS, PMS-Monorepo, Automated Remote Job Intelligence Pipeline, Courier Delivery App.", target: "#projects" },
+        skills: { text: "Backend & .NET, Frontend & UI, Data/Cloud/DevOps, Cross-Stack & DSA.", target: "#skills" },
+        sudo_hire_krishna: { text: "🚀 Access Granted! Scrolling to Contact in 5s.", target: "#contact" },
+        help: { text: "Commands: whoami, show_impact, stack_flexibility, timezone_check, projects, skills, theme --random, sudo_hire_krishna, clear", target: null }
+      };
+      const runCmd = (raw) => {
+        const cmd = raw.trim().toLowerCase().replace(/^>\s*/, "");
+        if (!cmd) return;
+        if (scrollTimer) clearTimeout(scrollTimer);
+        if (cmd === "clear") { consoleOut.innerHTML = ""; return; }
+        if (cmd === "theme --random") {
+          const opts = Array.from(themeSelect.options);
+          const pick = opts[Math.floor(Math.random() * opts.length)].value;
+          themeSelect.value = pick;
+          document.documentElement.setAttribute("data-theme", pick);
+          localStorage.setItem("kg-theme", pick);
+          consoleOut.innerHTML += `<p class="cmd-line"><span class="cmd-prefix">&gt;</span> Theme switched to ${pick}</p>`;
+          consoleOut.scrollTop = consoleOut.scrollHeight;
+          return;
+        }
+        const res = CMDS[cmd];
+        const msg = res ? res.text : `Unknown command '${cmd}'. Type 'help'.`;
+        consoleOut.innerHTML += `<p class="cmd-line"><span class="cmd-prefix">&gt;</span> ${cmd}</p><p class="cmd-line">${msg}</p>`;
+        consoleOut.scrollTop = consoleOut.scrollHeight;
+        if (res && res.target) {
+          scrollTimer = setTimeout(() => {
+            document.querySelector(res.target)?.scrollIntoView({ behavior: "smooth" });
+          }, 5000);
+        }
+      };
+      document.querySelectorAll(".explore-chip").forEach((c) => {
+        c.addEventListener("click", () => {
+          const cmd = c.dataset.cmd || "";
+          consoleInput.value = "";
+          let idx = 0;
+          const typer = setInterval(() => {
+            consoleInput.value += cmd[idx++];
+            if (idx >= cmd.length) {
+              clearInterval(typer);
+              runCmd(cmd);
+              consoleInput.value = "";
+            }
+          }, 28);
+        });
+      });
+      document.getElementById("console-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        runCmd(consoleInput.value);
+        consoleInput.value = "";
+      });
+
+      // Project Filters & Skill Matrix
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".filter-btn").forEach((b) => { b.classList.toggle("active", b === btn); b.setAttribute("aria-pressed", String(b === btn)); });
+          document.querySelectorAll(".project-card").forEach((c) => { c.hidden = !(btn.dataset.filter === "all" || c.dataset.category === btn.dataset.filter); });
+        });
+      });
+      const statusBar = document.getElementById("skill-status-bar");
+      document.querySelectorAll(".skill-pill").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          const skill = pill.dataset.skill;
+          const was = pill.classList.contains("active");
+          document.querySelectorAll(".skill-pill").forEach((p) => p.classList.remove("active"));
+          document.querySelectorAll("[data-skills]").forEach((c) => c.classList.remove("is-highlighted"));
+          if (was) { statusBar.textContent = "Click any skill chip to highlight matching experience & projects."; return; }
+          pill.classList.add("active");
+          let count = 0;
+          document.querySelectorAll("[data-skills]").forEach((c) => {
+            if (c.dataset.skills.split(",").includes(skill)) { c.classList.add("is-highlighted"); count++; }
+          });
+          statusBar.textContent = `${skill} → Highlighted in ${count} role(s) / project(s) above.`;
+        });
+      });
+
+      // Architecture Modal
+      const modal = document.getElementById("inspector-modal");
+      const backdrop = document.getElementById("modal-backdrop");
+      const closeBtn = document.getElementById("modal-close");
+      const openModal = (key) => {
+        const p = PROJECTS[key];
+        if (!p) return;
+        document.getElementById("modal-badge").textContent = p.badge;
+        document.getElementById("modal-title").textContent = p.title;
+        document.getElementById("modal-desc").textContent = p.desc;
+        document.getElementById("modal-github").href = p.github;
+        document.getElementById("modal-flow").innerHTML = p.flow.map((n, i) => i < p.flow.length - 1 ? `<div class="flow-node">${n}</div><div class="flow-arrow">&darr;</div>` : `<div class="flow-node">${n}</div>`).join("");
+        document.getElementById("modal-stack").innerHTML = p.stack.map((s) => `<span class="skill-pill">${s}</span>`).join("");
+        modal.hidden = false; backdrop.hidden = false; closeBtn.focus();
+      };
+      const closeModal = () => { modal.hidden = true; backdrop.hidden = true; };
+      document.querySelectorAll(".project-card").forEach((c) => {
+        c.addEventListener("click", () => openModal(c.dataset.project));
+        c.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openModal(c.dataset.project); } });
+      });
+      closeBtn.addEventListener("click", closeModal);
+      backdrop.addEventListener("click", closeModal);
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+      // Background Google Form Submission + mailto Fallback
+      const notice = document.getElementById("form-notice");
+
+      document.getElementById("direct-contact-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const name = document.getElementById("inq-name").value.trim();
+        const email = document.getElementById("inq-email").value.trim();
+        const type = document.getElementById("inq-type").value;
+        const msg = document.getElementById("inq-msg").value.trim();
+
+        const hasEntries = Object.values(GOOGLE_FORM_CONFIG.entries).every((v) => !v.includes("1111111111"));
+        if (GOOGLE_FORM_CONFIG.formId && GOOGLE_FORM_CONFIG.formId !== "PASTE_YOUR_GOOGLE_FORM_ID_HERE" && hasEntries) {
+          const actionUrl = `https://docs.google.com/forms/d/e/${GOOGLE_FORM_CONFIG.formId}/formResponse`;
+          const hiddenIframe = document.createElement("iframe");
+          hiddenIframe.name = "gf-hidden-target";
+          hiddenIframe.style.display = "none";
+
+          const hiddenForm = document.createElement("form");
+          hiddenForm.action = actionUrl;
+          hiddenForm.method = "POST";
+          hiddenForm.target = "gf-hidden-target";
+          hiddenForm.style.display = "none";
+
+          [
+            [GOOGLE_FORM_CONFIG.entries.name, name],
+            [GOOGLE_FORM_CONFIG.entries.email, email],
+            [GOOGLE_FORM_CONFIG.entries.type, type],
+            [GOOGLE_FORM_CONFIG.entries.message, msg]
+          ].forEach(([k, v]) => {
+            const inp = document.createElement("input");
+            inp.type = "hidden";
+            inp.name = k;
+            inp.value = v;
+            hiddenForm.appendChild(inp);
+          });
+
+          document.body.append(hiddenIframe, hiddenForm);
+          hiddenForm.submit();
+          setTimeout(() => { hiddenForm.remove(); hiddenIframe.remove(); }, 2000);
+          notice.textContent = "Inquiry submitted! Thank you.";
+          e.target.reset();
+          return;
+        }
+        const subject = encodeURIComponent(`[Portfolio Inquiry - ${type}] from ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nType: ${type}\n\n${msg}`);
+        window.location.href = `mailto:krishnagupta.kph.2001@gmail.com?subject=${subject}&body=${body}`;
+        notice.textContent = "Opening your email client (configure GOOGLE_FORM_CONFIG.formId for direct submission).";
+      });
+    });
+  </script>
+</body>
+</html>
