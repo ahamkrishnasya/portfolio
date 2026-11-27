@@ -1,115 +1,256 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="nocturne-gold">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Krishna Gupta — Full-Stack Software Engineer (.NET Core, Angular, SQL Server). Open to remote roles and custom software consulting across stacks and time zones."
-  />
+  <meta name="description"
+    content="Krishna Gupta — Full-Stack Software Engineer (.NET Core, Angular, SQL Server). Open to remote roles and custom software consulting across stacks and time zones." />
   <title>Krishna Gupta — Full-Stack Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <style>
     /* ========================================================================
        17-Theme Studio Variables
        ======================================================================== */
     :root,
     [data-theme="nocturne-gold"] {
-      --bg: #090d16; --panel: rgba(15, 22, 38, 0.84); --panel-solid: #0f1626;
-      --text: #f8fafc; --muted: #94a3b8; --accent: #e2c07d; --accent-ink: #090d16;
-      --teal: #2dd4bf; --border: rgba(226, 192, 125, 0.22); --grid: rgba(148, 163, 184, 0.07);
+      --bg: #090d16;
+      --panel: rgba(15, 22, 38, 0.84);
+      --panel-solid: #0f1626;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #e2c07d;
+      --accent-ink: #090d16;
+      --teal: #2dd4bf;
+      --border: rgba(226, 192, 125, 0.22);
+      --grid: rgba(148, 163, 184, 0.07);
     }
+
     [data-theme="cartographic-light"] {
-      --bg: #f6f3eb; --panel: rgba(255, 253, 248, 0.92); --panel-solid: #fffdf8;
-      --text: #142621; --muted: #4b5e57; --accent: #c2593f; --accent-ink: #ffffff;
-      --teal: #0f766e; --border: rgba(20, 38, 33, 0.16); --grid: rgba(20, 38, 33, 0.06);
+      --bg: #f6f3eb;
+      --panel: rgba(255, 253, 248, 0.92);
+      --panel-solid: #fffdf8;
+      --text: #142621;
+      --muted: #4b5e57;
+      --accent: #c2593f;
+      --accent-ink: #ffffff;
+      --teal: #0f766e;
+      --border: rgba(20, 38, 33, 0.16);
+      --grid: rgba(20, 38, 33, 0.06);
     }
+
     [data-theme="aurora-borealis"] {
-      --bg: #050d12; --panel: rgba(10, 24, 30, 0.84); --panel-solid: #0a181e;
-      --text: #ecfeff; --muted: #86efac; --accent: #34d399; --accent-ink: #05130e;
-      --teal: #38bdf8; --border: rgba(52, 211, 153, 0.26); --grid: rgba(56, 189, 248, 0.06);
+      --bg: #050d12;
+      --panel: rgba(10, 24, 30, 0.84);
+      --panel-solid: #0a181e;
+      --text: #ecfeff;
+      --muted: #86efac;
+      --accent: #34d399;
+      --accent-ink: #05130e;
+      --teal: #38bdf8;
+      --border: rgba(52, 211, 153, 0.26);
+      --grid: rgba(56, 189, 248, 0.06);
     }
+
     [data-theme="tectonic-magma"] {
-      --bg: #120907; --panel: rgba(28, 14, 11, 0.86); --panel-solid: #1c0e0b;
-      --text: #fff7ed; --muted: #fdba74; --accent: #f97316; --accent-ink: #120907;
-      --teal: #fbbf24; --border: rgba(249, 115, 22, 0.28); --grid: rgba(249, 115, 22, 0.06);
+      --bg: #120907;
+      --panel: rgba(28, 14, 11, 0.86);
+      --panel-solid: #1c0e0b;
+      --text: #fff7ed;
+      --muted: #fdba74;
+      --accent: #f97316;
+      --accent-ink: #120907;
+      --teal: #fbbf24;
+      --border: rgba(249, 115, 22, 0.28);
+      --grid: rgba(249, 115, 22, 0.06);
     }
+
     [data-theme="oceanic-currents"] {
-      --bg: #04101c; --panel: rgba(8, 24, 42, 0.86); --panel-solid: #08182a;
-      --text: #f0f9ff; --muted: #7dd3fc; --accent: #06b6d4; --accent-ink: #04101c;
-      --teal: #2dd4bf; --border: rgba(6, 182, 212, 0.28); --grid: rgba(6, 182, 212, 0.07);
+      --bg: #04101c;
+      --panel: rgba(8, 24, 42, 0.86);
+      --panel-solid: #08182a;
+      --text: #f0f9ff;
+      --muted: #7dd3fc;
+      --accent: #06b6d4;
+      --accent-ink: #04101c;
+      --teal: #2dd4bf;
+      --border: rgba(6, 182, 212, 0.28);
+      --grid: rgba(6, 182, 212, 0.07);
     }
+
     [data-theme="google-material"] {
-      --bg: #111318; --panel: rgba(24, 28, 36, 0.86); --panel-solid: #181c24;
-      --text: #f1f5f9; --muted: #9aa0a6; --accent: #4285f4; --accent-ink: #ffffff;
-      --teal: #34a853; --border: rgba(66, 133, 244, 0.28); --grid: rgba(66, 133, 244, 0.06);
+      --bg: #111318;
+      --panel: rgba(24, 28, 36, 0.86);
+      --panel-solid: #181c24;
+      --text: #f1f5f9;
+      --muted: #9aa0a6;
+      --accent: #4285f4;
+      --accent-ink: #ffffff;
+      --teal: #34a853;
+      --border: rgba(66, 133, 244, 0.28);
+      --grid: rgba(66, 133, 244, 0.06);
     }
+
     [data-theme="microsoft-azure"] {
-      --bg: #07101f; --panel: rgba(12, 24, 44, 0.86); --panel-solid: #0c182c;
-      --text: #f0f6ff; --muted: #93b4d4; --accent: #0078d4; --accent-ink: #ffffff;
-      --teal: #50e6ff; --border: rgba(80, 230, 255, 0.24); --grid: rgba(0, 120, 212, 0.08);
+      --bg: #07101f;
+      --panel: rgba(12, 24, 44, 0.86);
+      --panel-solid: #0c182c;
+      --text: #f0f6ff;
+      --muted: #93b4d4;
+      --accent: #0078d4;
+      --accent-ink: #ffffff;
+      --teal: #50e6ff;
+      --border: rgba(80, 230, 255, 0.24);
+      --grid: rgba(0, 120, 212, 0.08);
     }
+
     [data-theme="amazon-aws"] {
-      --bg: #0d1117; --panel: rgba(22, 27, 34, 0.88); --panel-solid: #161b22;
-      --text: #f0f6fc; --muted: #8b949e; --accent: #ff9900; --accent-ink: #0d1117;
-      --teal: #38bdf8; --border: rgba(255, 153, 0, 0.26); --grid: rgba(255, 153, 0, 0.05);
+      --bg: #0d1117;
+      --panel: rgba(22, 27, 34, 0.88);
+      --panel-solid: #161b22;
+      --text: #f0f6fc;
+      --muted: #8b949e;
+      --accent: #ff9900;
+      --accent-ink: #0d1117;
+      --teal: #38bdf8;
+      --border: rgba(255, 153, 0, 0.26);
+      --grid: rgba(255, 153, 0, 0.05);
     }
+
     [data-theme="apple-obsidian"] {
-      --bg: #09090b; --panel: rgba(24, 24, 27, 0.84); --panel-solid: #18181b;
-      --text: #fafafa; --muted: #a1a1aa; --accent: #e4e4e7; --accent-ink: #09090b;
-      --teal: #38bdf8; --border: rgba(255, 255, 255, 0.14); --grid: rgba(255, 255, 255, 0.04);
+      --bg: #09090b;
+      --panel: rgba(24, 24, 27, 0.84);
+      --panel-solid: #18181b;
+      --text: #fafafa;
+      --muted: #a1a1aa;
+      --accent: #e4e4e7;
+      --accent-ink: #09090b;
+      --teal: #38bdf8;
+      --border: rgba(255, 255, 255, 0.14);
+      --grid: rgba(255, 255, 255, 0.04);
     }
+
     [data-theme="meta-horizon"] {
-      --bg: #080d1a; --panel: rgba(16, 24, 43, 0.86); --panel-solid: #10182b;
-      --text: #f8fafc; --muted: #94a3b8; --accent: #0668e1; --accent-ink: #ffffff;
-      --teal: #00c2ff; --border: rgba(0, 194, 255, 0.24); --grid: rgba(6, 104, 225, 0.07);
+      --bg: #080d1a;
+      --panel: rgba(16, 24, 43, 0.86);
+      --panel-solid: #10182b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #0668e1;
+      --accent-ink: #ffffff;
+      --teal: #00c2ff;
+      --border: rgba(0, 194, 255, 0.24);
+      --grid: rgba(6, 104, 225, 0.07);
     }
+
     [data-theme="netflix-cinema"] {
-      --bg: #0c090a; --panel: rgba(24, 16, 18, 0.88); --panel-solid: #181012;
-      --text: #fafafa; --muted: #a3a3a3; --accent: #e50914; --accent-ink: #ffffff;
-      --teal: #f59e0b; --border: rgba(229, 9, 20, 0.28); --grid: rgba(229, 9, 20, 0.06);
+      --bg: #0c090a;
+      --panel: rgba(24, 16, 18, 0.88);
+      --panel-solid: #181012;
+      --text: #fafafa;
+      --muted: #a3a3a3;
+      --accent: #e50914;
+      --accent-ink: #ffffff;
+      --teal: #f59e0b;
+      --border: rgba(229, 9, 20, 0.28);
+      --grid: rgba(229, 9, 20, 0.06);
     }
+
     [data-theme="spotify-dark"] {
-      --bg: #09110d; --panel: rgba(16, 28, 22, 0.86); --panel-solid: #101c16;
-      --text: #f0fdf4; --muted: #86efac; --accent: #1db954; --accent-ink: #06130b;
-      --teal: #2dd4bf; --border: rgba(29, 185, 84, 0.28); --grid: rgba(29, 185, 84, 0.06);
+      --bg: #09110d;
+      --panel: rgba(16, 28, 22, 0.86);
+      --panel-solid: #101c16;
+      --text: #f0fdf4;
+      --muted: #86efac;
+      --accent: #1db954;
+      --accent-ink: #06130b;
+      --teal: #2dd4bf;
+      --border: rgba(29, 185, 84, 0.28);
+      --grid: rgba(29, 185, 84, 0.06);
     }
+
     [data-theme="tcs-enterprise"] {
-      --bg: #080e1a; --panel: rgba(14, 22, 39, 0.86); --panel-solid: #0e1627;
-      --text: #f8fafc; --muted: #94a3b8; --accent: #3b82f6; --accent-ink: #ffffff;
-      --teal: #ec4899; --border: rgba(59, 130, 246, 0.26); --grid: rgba(59, 130, 246, 0.06);
+      --bg: #080e1a;
+      --panel: rgba(14, 22, 39, 0.86);
+      --panel-solid: #0e1627;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-ink: #ffffff;
+      --teal: #ec4899;
+      --border: rgba(59, 130, 246, 0.26);
+      --grid: rgba(59, 130, 246, 0.06);
     }
+
     [data-theme="infosys-cobalt"] {
-      --bg: #061021; --panel: rgba(12, 24, 48, 0.86); --panel-solid: #0c1830;
-      --text: #f8fafc; --muted: #93c5fd; --accent: #007cc3; --accent-ink: #ffffff;
-      --teal: #38bdf8; --border: rgba(0, 124, 195, 0.3); --grid: rgba(56, 189, 248, 0.06);
+      --bg: #061021;
+      --panel: rgba(12, 24, 48, 0.86);
+      --panel-solid: #0c1830;
+      --text: #f8fafc;
+      --muted: #93c5fd;
+      --accent: #007cc3;
+      --accent-ink: #ffffff;
+      --teal: #38bdf8;
+      --border: rgba(0, 124, 195, 0.3);
+      --grid: rgba(56, 189, 248, 0.06);
     }
+
     [data-theme="wipro-spectrum"] {
-      --bg: #0c0a18; --panel: rgba(22, 18, 42, 0.86); --panel-solid: #16122a;
-      --text: #faf5ff; --muted: #c4b5fd; --accent: #a855f7; --accent-ink: #ffffff;
-      --teal: #2dd4bf; --border: rgba(168, 85, 247, 0.28); --grid: rgba(168, 85, 247, 0.06);
+      --bg: #0c0a18;
+      --panel: rgba(22, 18, 42, 0.86);
+      --panel-solid: #16122a;
+      --text: #faf5ff;
+      --muted: #c4b5fd;
+      --accent: #a855f7;
+      --accent-ink: #ffffff;
+      --teal: #2dd4bf;
+      --border: rgba(168, 85, 247, 0.28);
+      --grid: rgba(168, 85, 247, 0.06);
     }
+
     [data-theme="capgemini-ace"] {
-      --bg: #07121e; --panel: rgba(12, 26, 42, 0.86); --panel-solid: #0c1a2a;
-      --text: #f0f9ff; --muted: #7dd3fc; --accent: #0070ad; --accent-ink: #ffffff;
-      --teal: #12abdb; --border: rgba(18, 171, 219, 0.28); --grid: rgba(18, 171, 219, 0.06);
+      --bg: #07121e;
+      --panel: rgba(12, 26, 42, 0.86);
+      --panel-solid: #0c1a2a;
+      --text: #f0f9ff;
+      --muted: #7dd3fc;
+      --accent: #0070ad;
+      --accent-ink: #ffffff;
+      --teal: #12abdb;
+      --border: rgba(18, 171, 219, 0.28);
+      --grid: rgba(18, 171, 219, 0.06);
     }
+
     [data-theme="accenture-violet"] {
-      --bg: #0d0814; --panel: rgba(23, 14, 36, 0.86); --panel-solid: #170e24;
-      --text: #faf5ff; --muted: #d8b4fe; --accent: #a100ff; --accent-ink: #ffffff;
-      --teal: #38bdf8; --border: rgba(161, 0, 255, 0.28); --grid: rgba(161, 0, 255, 0.06);
+      --bg: #0d0814;
+      --panel: rgba(23, 14, 36, 0.86);
+      --panel-solid: #170e24;
+      --text: #faf5ff;
+      --muted: #d8b4fe;
+      --accent: #a100ff;
+      --accent-ink: #ffffff;
+      --teal: #38bdf8;
+      --border: rgba(161, 0, 255, 0.28);
+      --grid: rgba(161, 0, 255, 0.06);
     }
 
     /* ========================================================================
        Base, Parallax Topographic Grid & Natural Phenomena Canvas
        ======================================================================== */
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
@@ -119,8 +260,12 @@
       overflow-x: hidden;
       transition: background-color 0.25s ease, color 0.25s ease;
     }
+
     .topo-bg {
-      position: fixed; inset: -40px; z-index: 0; pointer-events: none;
+      position: fixed;
+      inset: -40px;
+      z-index: 0;
+      pointer-events: none;
       background-image:
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cpath d='M0 65 Q65 20 130 65 T260 65 M0 130 Q65 85 130 130 T260 130 M0 195 Q65 150 130 195 T260 195' fill='none' stroke='%2394a3b8' stroke-opacity='0.08' stroke-width='1'/%3E%3C/svg%3E"),
         linear-gradient(to right, var(--grid) 1px, transparent 1px),
@@ -129,265 +274,813 @@
       transform: translate3d(var(--px, 0px), var(--py, 0px), 0);
       transition: transform 0.12s ease-out;
     }
+
     #phenomenaCanvas {
-      position: fixed; inset: 0; width: 100%; height: 100%;
-      z-index: 0; pointer-events: none; opacity: 0.65;
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.65;
     }
-    main, footer { position: relative; z-index: 1; }
-    h1, h2, h3 { font-family: "Space Grotesk", system-ui, sans-serif; }
-    a { color: var(--teal); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+    main,
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Space Grotesk", system-ui, sans-serif;
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+    }
+
     .skip-link {
-      position: absolute; left: -9999px; top: 0; background: var(--accent);
-      color: var(--accent-ink); font-weight: 700; padding: 0.6rem 1rem; z-index: 1000;
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      padding: 0.6rem 1rem;
+      z-index: 1000;
     }
-    .skip-link:focus { left: 1rem; top: 1rem; border-radius: 8px; }
-    .container { width: min(100% - 2rem, 1140px); margin-inline: auto; }
-    .section { padding: 3.5rem 0; }
-    .section-header { margin-bottom: 1.4rem; }
-    .section-header h2 { margin: 0.2rem 0 0.3rem; font-size: clamp(1.5rem, 2.5vw, 2rem); }
-    .section-subtitle { margin: 0; color: var(--muted); }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+      border-radius: 8px;
+    }
+
+    .container {
+      width: min(100% - 2rem, 1140px);
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 3.5rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 1.4rem;
+    }
+
+    .section-header h2 {
+      margin: 0.2rem 0 0.3rem;
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+    }
+
+    .section-subtitle {
+      margin: 0;
+      color: var(--muted);
+    }
+
     .mono-tag {
-      margin: 0; font-family: "JetBrains Mono", monospace; font-size: 0.76rem;
-      letter-spacing: 0.05em; color: var(--accent);
+      margin: 0;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.76rem;
+      letter-spacing: 0.05em;
+      color: var(--accent);
     }
+
     .mono-pill {
-      display: inline-flex; align-items: center; gap: 0.35rem;
-      font-family: "JetBrains Mono", monospace; font-size: 0.72rem;
-      padding: 0.24rem 0.6rem; border-radius: 999px;
-      border: 1px solid var(--border); color: var(--accent); white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.72rem;
+      padding: 0.24rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      white-space: nowrap;
     }
-    .pill-teal { color: var(--teal); border-color: rgba(45, 212, 191, 0.35); }
+
+    .pill-teal {
+      color: var(--teal);
+      border-color: rgba(45, 212, 191, 0.35);
+    }
 
     /* ========================================================================
        Header, Dual Clocks (Local + UTC) & Theme Studio
        ======================================================================== */
     .site-header {
-      position: sticky; top: 0; z-index: 100;
+      position: sticky;
+      top: 0;
+      z-index: 100;
       background: color-mix(in srgb, var(--bg) 86%, transparent);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
+
     .header-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      min-height: 64px; gap: 0.75rem; flex-wrap: wrap; padding: 0.45rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      padding: 0.45rem 0;
     }
-    .brand-group { display: flex; align-items: center; gap: 0.55rem; }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
     .brand {
-      display: inline-flex; align-items: center; gap: 0.55rem;
-      background: transparent; border: 0; color: var(--text);
-      font-family: "Space Grotesk", sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; padding: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: transparent;
+      border: 0;
+      color: var(--text);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 0;
     }
+
     .brand-mark {
-      display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px;
-      font-family: "JetBrains Mono", monospace; font-size: 0.82rem;
-      border: 1px solid var(--accent); color: var(--accent);
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.82rem;
+      border: 1px solid var(--accent);
+      color: var(--accent);
     }
+
     .easter-badge {
-      font-family: "JetBrains Mono", monospace; font-size: 0.68rem;
-      padding: 0.16rem 0.5rem; border-radius: 999px;
-      background: var(--teal); color: #061316; font-weight: 700;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.68rem;
+      padding: 0.16rem 0.5rem;
+      border-radius: 999px;
+      background: var(--teal);
+      color: #061316;
+      font-weight: 700;
     }
-    .telemetry-bar { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+
+    .telemetry-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
     .theme-select {
-      background: var(--panel-solid); color: var(--text);
-      border: 1px solid var(--border); border-radius: 999px;
-      padding: 0.32rem 0.75rem; font-family: "JetBrains Mono", monospace;
-      font-size: 0.74rem; cursor: pointer;
+      background: var(--panel-solid);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.32rem 0.75rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.74rem;
+      cursor: pointer;
     }
-    .primary-nav ul { display: flex; list-style: none; margin: 0; padding: 0; gap: 1rem; }
-    .primary-nav a { color: var(--muted); font-size: 0.88rem; font-weight: 600; }
-    .primary-nav a:hover { color: var(--text); text-decoration: none; }
+
+    .primary-nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 1rem;
+    }
+
+    .primary-nav a {
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .primary-nav a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
     .nav-toggle {
-      display: none; flex-direction: column; gap: 5px; background: transparent;
-      border: 1px solid var(--border); border-radius: 8px; padding: 0.42rem 0.52rem; cursor: pointer;
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.42rem 0.52rem;
+      cursor: pointer;
     }
-    .nav-toggle-bar { width: 18px; height: 2px; background: var(--text); }
+
+    .nav-toggle-bar {
+      width: 18px;
+      height: 2px;
+      background: var(--text);
+    }
 
     /* ========================================================================
        Hero & Command Console
        ======================================================================== */
-    .hero { padding: 3.75rem 0 3.25rem; border-bottom: 1px solid var(--border); }
-    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.95fr; gap: 2rem; align-items: start; }
-    .hero h1 {
-      margin: 0.35rem 0 0.6rem; font-size: clamp(2.2rem, 4.5vw, 3.25rem);
-      line-height: 1.12; color: var(--accent);
+    .hero {
+      padding: 3.75rem 0 3.25rem;
+      border-bottom: 1px solid var(--border);
     }
-    .headline { margin: 0 0 1.25rem; color: var(--muted); font-size: 1rem; }
-    .headline strong { color: var(--text); }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.15rem; }
-    .quick-explore { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.95fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .hero h1 {
+      margin: 0.35rem 0 0.6rem;
+      font-size: clamp(2.2rem, 4.5vw, 3.25rem);
+      line-height: 1.12;
+      color: var(--accent);
+    }
+
+    .headline {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .headline strong {
+      color: var(--text);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .quick-explore {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
     .explore-chip {
-      background: var(--panel); border: 1px solid var(--border); color: var(--teal);
-      font-family: "JetBrains Mono", monospace; font-size: 0.72rem;
-      padding: 0.3rem 0.62rem; border-radius: 8px; cursor: pointer;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--teal);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.72rem;
+      padding: 0.3rem 0.62rem;
+      border-radius: 8px;
+      cursor: pointer;
       transition: border-color 0.15s ease, transform 0.1s ease;
     }
-    .explore-chip:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+
+    .explore-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
 
     .console-card {
-      background: var(--panel); backdrop-filter: blur(12px);
-      border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+      background: var(--panel);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
     }
+
     .console-header {
-      display: flex; align-items: center; gap: 0.6rem;
-      padding: 0.65rem 1rem; border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.65rem 1rem;
+      border-bottom: 1px solid var(--border);
     }
-    .console-dots { display: flex; gap: 0.4rem; }
-    .dot { width: 10px; height: 10px; border-radius: 50%; }
-    .dot.red { background: #ef4444; }
-    .dot.gold { background: var(--accent); }
-    .dot.teal { background: var(--teal); }
-    .console-title { font-family: "JetBrains Mono", monospace; font-size: 0.76rem; color: var(--muted); }
+
+    .console-dots {
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .dot.red {
+      background: #ef4444;
+    }
+
+    .dot.gold {
+      background: var(--accent);
+    }
+
+    .dot.teal {
+      background: var(--teal);
+    }
+
+    .console-title {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
     .console-output {
-      padding: 0.85rem 1rem; min-height: 180px; max-height: 235px;
-      overflow-y: auto; font-family: "JetBrains Mono", monospace; font-size: 0.78rem;
+      padding: 0.85rem 1rem;
+      min-height: 180px;
+      max-height: 235px;
+      overflow-y: auto;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.78rem;
     }
-    .cmd-line { margin: 0 0 0.45rem; }
-    .cmd-prefix { color: var(--teal); font-weight: 700; margin-right: 0.35rem; }
+
+    .cmd-line {
+      margin: 0 0 0.45rem;
+    }
+
+    .cmd-prefix {
+      color: var(--teal);
+      font-weight: 700;
+      margin-right: 0.35rem;
+    }
+
     .console-input-row {
-      display: flex; align-items: center; gap: 0.5rem;
-      padding: 0.65rem 1rem; border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1rem;
+      border-top: 1px solid var(--border);
     }
+
     .console-input-row input {
-      flex: 1; background: transparent; border: 0; color: var(--text);
-      font-family: "JetBrains Mono", monospace; font-size: 0.8rem; outline: none;
+      flex: 1;
+      background: transparent;
+      border: 0;
+      color: var(--text);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.8rem;
+      outline: none;
     }
+
     .btn-run {
-      background: var(--accent); color: var(--accent-ink); border: 0;
-      border-radius: 6px; padding: 0.32rem 0.72rem;
-      font-family: "JetBrains Mono", monospace; font-size: 0.74rem; font-weight: 700; cursor: pointer;
+      background: var(--accent);
+      color: var(--accent-ink);
+      border: 0;
+      border-radius: 6px;
+      padding: 0.32rem 0.72rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
     }
 
     /* ========================================================================
        Buttons, Cards, Filters & Skill Matrix
        ======================================================================== */
     .btn {
-      display: inline-flex; align-items: center; justify-content: center;
-      padding: 0.58rem 1rem; border-radius: 8px; font-size: 0.86rem; font-weight: 700;
-      font-family: inherit; cursor: pointer; border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.58rem 1rem;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      border: 1px solid transparent;
     }
-    .btn:hover { text-decoration: none; }
-    .btn:active { transform: translateY(1px); }
-    .btn-accent { background: var(--accent); color: var(--accent-ink); }
-    .btn-outline { background: var(--panel); color: var(--text); border-color: var(--border); }
-    .btn-outline:hover { border-color: var(--accent); }
-    .btn-ghost { background: transparent; color: var(--muted); border-color: var(--border); }
-    .btn-ghost:hover { color: var(--text); }
 
-    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; }
+    .btn:hover {
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-outline {
+      background: var(--panel);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--muted);
+      border-color: var(--border);
+    }
+
+    .btn-ghost:hover {
+      color: var(--text);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 1rem;
+    }
+
     .glass-card {
-      background: var(--panel); backdrop-filter: blur(12px);
-      border: 1px solid var(--border); border-radius: 12px; padding: 1.35rem;
-      display: flex; flex-direction: column; gap: 0.65rem;
+      background: var(--panel);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
       transition: border-color 0.2s ease, transform 0.2s ease;
     }
-    .glass-card.is-highlighted { border-color: var(--teal); box-shadow: 0 0 0 1px var(--teal); }
-    .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 0.65rem; }
-    .glass-card h3 { margin: 0; font-size: 1.06rem; }
-    .org { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.9rem; }
-    .card-body { margin: 0; color: var(--muted); font-size: 0.94rem; }
-    .project-card { cursor: pointer; }
-    .project-card:hover { border-color: var(--accent); transform: translateY(-2px); }
-    .project-card[hidden] { display: none; }
-    .inspect-cue { margin-top: auto; padding-top: 0.45rem; font-family: "JetBrains Mono", monospace; font-size: 0.76rem; color: var(--accent); }
 
-    .projects-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; }
-    .filter-group { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .filter-btn {
-      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
-      border-radius: 999px; padding: 0.4rem 0.9rem;
-      font-family: "JetBrains Mono", monospace; font-size: 0.76rem; cursor: pointer;
+    .glass-card.is-highlighted {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 1px var(--teal);
     }
-    .filter-btn.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.65rem;
+    }
+
+    .glass-card h3 {
+      margin: 0;
+      font-size: 1.06rem;
+    }
+
+    .org {
+      margin: 0.2rem 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .card-body {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .project-card {
+      cursor: pointer;
+    }
+
+    .project-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .project-card[hidden] {
+      display: none;
+    }
+
+    .inspect-cue {
+      margin-top: auto;
+      padding-top: 0.45rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.76rem;
+      color: var(--accent);
+    }
+
+    .projects-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-btn {
+      background: var(--panel);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.4rem 0.9rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.76rem;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
 
     .skill-status-bar {
-      background: var(--panel); border: 1px solid var(--border); border-left: 3px solid var(--teal);
-      border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 1.25rem;
-      font-family: "JetBrains Mono", monospace; font-size: 0.8rem; color: var(--teal);
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--teal);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1.25rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.8rem;
+      color: var(--teal);
     }
-    .skill-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+
+    .skill-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
     .skill-pill {
       background: color-mix(in srgb, var(--bg) 60%, transparent);
-      border: 1px solid var(--border); color: var(--text);
-      font-family: "JetBrains Mono", monospace; font-size: 0.76rem;
-      padding: 0.3rem 0.6rem; border-radius: 6px; cursor: pointer;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.76rem;
+      padding: 0.3rem 0.6rem;
+      border-radius: 6px;
+      cursor: pointer;
     }
-    .skill-pill:hover, .skill-pill.active { border-color: var(--teal); color: var(--teal); }
+
+    .skill-pill:hover,
+    .skill-pill.active {
+      border-color: var(--teal);
+      color: var(--teal);
+    }
 
     /* ========================================================================
        Direct Response Contact Form & Modal
        ======================================================================== */
-    .contact-form { display: grid; gap: 0.85rem; margin-top: 1rem; }
-    .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.85rem; }
-    .field { display: flex; flex-direction: column; gap: 0.3rem; }
-    .field label { font-family: "JetBrains Mono", monospace; font-size: 0.76rem; color: var(--muted); }
-    .field input, .field select, .field textarea {
-      background: color-mix(in srgb, var(--bg) 65%, transparent);
-      border: 1px solid var(--border); border-radius: 8px;
-      color: var(--text); font-family: inherit; font-size: 0.9rem; padding: 0.58rem 0.75rem;
+    .contact-form {
+      display: grid;
+      gap: 0.85rem;
+      margin-top: 1rem;
     }
-    .form-notice { min-height: 1.35rem; margin: 0.4rem 0 0; font-family: "JetBrains Mono", monospace; font-size: 0.8rem; color: var(--teal); }
 
-    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.68); backdrop-filter: blur(4px); z-index: 200; }
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .field label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      background: color-mix(in srgb, var(--bg) 65%, transparent);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 0.58rem 0.75rem;
+    }
+
+    .form-notice {
+      min-height: 1.35rem;
+      margin: 0.4rem 0 0;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.8rem;
+      color: var(--teal);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.68);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+    }
+
     .inspector-modal {
-      position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
-      width: min(94vw, 540px); max-height: 88vh; overflow-y: auto;
-      background: var(--panel-solid); border: 1px solid var(--border); border-radius: 14px;
-      padding: 1.65rem; z-index: 210; display: flex; flex-direction: column; gap: 1rem;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(94vw, 540px);
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--panel-solid);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.65rem;
+      z-index: 210;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
     }
-    .inspector-modal[hidden], .modal-backdrop[hidden] { display: none; }
-    .modal-header { display: flex; justify-content: space-between; align-items: center; }
+
+    .inspector-modal[hidden],
+    .modal-backdrop[hidden] {
+      display: none;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
     .modal-close {
-      background: transparent; border: 1px solid var(--border); color: var(--text);
-      border-radius: 8px; width: 34px; height: 34px; font-size: 1.25rem; cursor: pointer;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      width: 34px;
+      height: 34px;
+      font-size: 1.25rem;
+      cursor: pointer;
     }
-    .flow-diagram { display: flex; flex-direction: column; gap: 0.4rem; }
+
+    .flow-diagram {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
     .flow-node {
       background: color-mix(in srgb, var(--bg) 65%, transparent);
-      border: 1px solid var(--border); border-radius: 8px;
-      padding: 0.5rem 0.75rem; font-family: "JetBrains Mono", monospace; font-size: 0.76rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem 0.75rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.76rem;
     }
-    .flow-arrow { text-align: center; color: var(--teal); font-family: "JetBrains Mono", monospace; font-size: 0.78rem; }
+
+    .flow-arrow {
+      text-align: center;
+      color: var(--teal);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.78rem;
+    }
 
     .particle {
-      position: fixed; width: 7px; height: 7px; border-radius: 50%;
-      pointer-events: none; z-index: 999; animation: burst 650ms ease-out forwards;
+      position: fixed;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 999;
+      animation: burst 650ms ease-out forwards;
     }
+
     @keyframes burst {
-      0% { transform: translate(0, 0) scale(1); opacity: 1; }
-      100% { transform: translate(var(--tx), var(--ty)) scale(0.2); opacity: 0; }
-    }
-
-    .site-footer { border-top: 1px solid var(--border); padding: 1.75rem 0; color: var(--muted); font-size: 0.88rem; }
-    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
-    .footer-inner p { margin: 0; }
-    .footer-links { display: flex; gap: 1rem; }
-
-    @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } }
-    @media (max-width: 780px) {
-      .nav-toggle { display: inline-flex; }
-      .primary-nav {
-        display: none; position: absolute; top: 100%; left: 0; right: 0;
-        background: var(--panel-solid); border-bottom: 1px solid var(--border); padding: 1rem;
+      0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
       }
-      .primary-nav.open { display: block; }
-      .primary-nav ul { flex-direction: column; gap: 0.85rem; }
+
+      100% {
+        transform: translate(var(--tx), var(--ty)) scale(0.2);
+        opacity: 0;
+      }
     }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1rem;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .primary-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--panel-solid);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem;
+      }
+
+      .primary-nav.open {
+        display: block;
+      }
+
+      .primary-nav ul {
+        flex-direction: column;
+        gap: 0.85rem;
+      }
+    }
+
     @media (max-width: 480px) {
-      .section { padding: 2.5rem 0; }
-      .hero { padding: 2.5rem 0 2.25rem; }
-      .header-inner { gap: 0.5rem; }
-      .telemetry-bar { width: 100%; justify-content: space-between; }
-      .theme-select { max-width: 150px; }
-      .console-output { min-height: 140px; max-height: 190px; }
-      .inspector-modal { padding: 1.15rem; width: 95vw; }
-      .footer-inner { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+      .section {
+        padding: 2.5rem 0;
+      }
+
+      .hero {
+        padding: 2.5rem 0 2.25rem;
+      }
+
+      .header-inner {
+        gap: 0.5rem;
+      }
+
+      .telemetry-bar {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .theme-select {
+        max-width: 150px;
+      }
+
+      .console-output {
+        min-height: 140px;
+        max-height: 190px;
+      }
+
+      .inspector-modal {
+        padding: 1.15rem;
+        width: 95vw;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+      }
     }
   </style>
 </head>
+
 <body>
   <div class="topo-bg" id="topo-bg" aria-hidden="true"></div>
   <canvas id="phenomenaCanvas" aria-hidden="true"></canvas>
@@ -396,7 +1089,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand-group">
-        <button id="brand-logo-btn" class="brand" type="button" aria-label="Krishna Gupta (click 5 times for Easter egg)">
+        <button id="brand-logo-btn" class="brand" type="button"
+          aria-label="Krishna Gupta (click 5 times for Easter egg)">
           <span class="brand-mark" aria-hidden="true">KG</span>
           <span>Krishna Gupta</span>
         </button>
@@ -428,7 +1122,8 @@
           <option value="accenture-violet">Accenture Violet</option>
         </select>
 
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle menu">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+          aria-label="Toggle menu">
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
@@ -454,15 +1149,20 @@
           <p class="mono-tag">OPEN TO REMOTE ROLES &amp; CUSTOM SOFTWARE CONSULTING</p>
           <h1>Krishna Gupta</h1>
           <p class="headline">
-            Full-Stack Software Engineer (<strong>.NET Core</strong>, <strong>Angular</strong>, <strong>SQL Server</strong>) | Open to Remote Roles &amp; Custom Software Consulting Across Stacks &amp; Time Zones
+            Full-Stack Software Engineer (<strong>.NET Core</strong>, <strong>Angular</strong>, <strong>SQL
+              Server</strong>) | Open to Remote Roles &amp; Custom Software Consulting Across Stacks &amp; Time Zones
           </p>
 
           <div class="hero-actions">
-            <button id="copy-email-btn" class="btn btn-accent" type="button" data-email="krishnagupta.kph.2001@gmail.com">
+            <button id="copy-email-btn" class="btn btn-accent" type="button"
+              data-email="krishnagupta.kph.2001@gmail.com">
               Copy Email
             </button>
-            <a class="btn btn-ghost" href="https://github.com/ahamkrishnasya" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="btn btn-ghost" href="https://leetcode.com/u/aham_krishnasya/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+            <a class="btn btn-outline" href="Krishna_Gupta_CV.pdf" download="Krishna_Gupta_CV.pdf">Download CV</a>
+            <a class="btn btn-ghost" href="https://github.com/ahamkrishnasya" target="_blank"
+              rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-ghost" href="https://leetcode.com/u/aham_krishnasya/" target="_blank"
+              rel="noopener noreferrer">LeetCode</a>
           </div>
 
           <div class="quick-explore" role="group" aria-label="Quick console commands">
@@ -490,7 +1190,8 @@
           <form id="console-form" class="console-input-row">
             <label for="console-input" class="sr-only">Type a console command</label>
             <span class="cmd-prefix" aria-hidden="true">$</span>
-            <input id="console-input" type="text" placeholder="Type whoami, show_impact, theme --random, clear..." autocomplete="off" spellcheck="false" />
+            <input id="console-input" type="text" placeholder="Type whoami, show_impact, theme --random, clear..."
+              autocomplete="off" spellcheck="false" />
             <button class="btn-run" type="submit">Run</button>
           </form>
         </div>
@@ -505,7 +1206,8 @@
         </div>
 
         <div class="cards-grid">
-          <article class="glass-card" data-skills="C#,.NET Core,ASP.NET Core,Web API,Angular,SQL Server,Azure DevOps,ServiceNow,Git">
+          <article class="glass-card"
+            data-skills="C#,.NET Core,ASP.NET Core,Web API,Angular,SQL Server,Azure DevOps,ServiceNow,Git">
             <div class="card-top">
               <div>
                 <h3>Software Engineer I — Intelegencia Analytics Pvt Ltd</h3>
@@ -514,11 +1216,14 @@
               <span class="mono-pill pill-teal">Nov 2025 – Present</span>
             </div>
             <p class="card-body">
-              Production support, incident triage, root-cause analysis, bug fixes, and feature enhancements across 45+ live applications in a US healthcare &amp; insurance enterprise ecosystem (C#, .NET, ASP.NET Core / Web API, Angular, SQL Server, Azure DevOps, ServiceNow, Git).
+              Production support, incident triage, root-cause analysis, bug fixes, and feature enhancements across 45+
+              live applications in a US healthcare &amp; insurance enterprise ecosystem (C#, .NET, ASP.NET Core / Web
+              API, Angular, SQL Server, Azure DevOps, ServiceNow, Git).
             </p>
           </article>
 
-          <article class="glass-card" data-skills="C#,ASP.NET Core,Entity Framework Core,SQL Server,JavaScript,HTML5,CSS3,Bootstrap">
+          <article class="glass-card"
+            data-skills="C#,ASP.NET Core,Entity Framework Core,SQL Server,JavaScript,HTML5,CSS3,Bootstrap">
             <div class="card-top">
               <div>
                 <h3>Software Developer — Webcity Technologies LLP</h3>
@@ -527,7 +1232,9 @@
               <span class="mono-pill">Sep 2024 – Nov 2025</span>
             </div>
             <p class="card-body">
-              Built full-stack ERP &amp; CRM modules (including Excel product import pipelines and picker analytics dashboards) for an optical retail &amp; distribution client, and a QR-based goods scanning and tracking application for a solar manufacturing &amp; logistics client.
+              Built full-stack ERP &amp; CRM modules (including Excel product import pipelines and picker analytics
+              dashboards) for an optical retail &amp; distribution client, and a QR-based goods scanning and tracking
+              application for a solar manufacturing &amp; logistics client.
             </p>
           </article>
         </div>
@@ -544,40 +1251,51 @@
           </div>
           <div class="filter-group" role="group" aria-label="Filter projects">
             <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter-btn" type="button" data-filter="dotnet" aria-pressed="false">.NET &amp; Full-Stack</button>
-            <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation &amp; Tools</button>
+            <button class="filter-btn" type="button" data-filter="dotnet" aria-pressed="false">.NET &amp;
+              Full-Stack</button>
+            <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation &amp;
+              Tools</button>
           </div>
         </div>
 
         <div class="cards-grid">
-          <article class="glass-card project-card" data-category="dotnet" data-project="ibms" data-skills="C#,ASP.NET Core,Entity Framework Core,Identity Core,SQL Server,Bootstrap" tabindex="0" role="button">
+          <article class="glass-card project-card" data-category="dotnet" data-project="ibms"
+            data-skills="C#,ASP.NET Core,Entity Framework Core,Identity Core,SQL Server,Bootstrap" tabindex="0"
+            role="button">
             <div class="card-top">
               <h3>Inventory and Billing Management System (IBMS)</h3>
               <span class="mono-pill">.NET &amp; Full-Stack</span>
             </div>
-            <p class="card-body">ASP.NET Core MVC, Entity Framework Core, Identity Framework Core, SQL Server, Bootstrap 5.3.8.</p>
+            <p class="card-body">ASP.NET Core MVC, Entity Framework Core, Identity Framework Core, SQL Server, Bootstrap
+              5.3.8.</p>
             <span class="inspect-cue">[ + Inspect Architecture ]</span>
           </article>
 
-          <article class="glass-card project-card" data-category="dotnet" data-project="pms" data-skills="C#,.NET Core,ASP.NET Core,Entity Framework Core,.NET Aspire,PostgreSQL" tabindex="0" role="button">
+          <article class="glass-card project-card" data-category="dotnet" data-project="pms"
+            data-skills="C#,.NET Core,ASP.NET Core,Entity Framework Core,.NET Aspire,PostgreSQL" tabindex="0"
+            role="button">
             <div class="card-top">
               <h3>Property Management System (PMS-Monorepo)</h3>
               <span class="mono-pill">.NET &amp; Full-Stack</span>
             </div>
-            <p class="card-body">.NET Aspire, ASP.NET Core Minimal APIs, Entity Framework Core, PostgreSQL (strictly separate from IBMS).</p>
+            <p class="card-body">.NET Aspire, ASP.NET Core Minimal APIs, Entity Framework Core, PostgreSQL (strictly
+              separate from IBMS).</p>
             <span class="inspect-cue">[ + Inspect Architecture ]</span>
           </article>
 
-          <article class="glass-card project-card" data-category="automation" data-project="job-pipeline" data-skills="Python,GitHub Actions,REST APIs,Git" tabindex="0" role="button">
+          <article class="glass-card project-card" data-category="automation" data-project="job-pipeline"
+            data-skills="Python,GitHub Actions,REST APIs,Git" tabindex="0" role="button">
             <div class="card-top">
               <h3>Automated Remote Job Intelligence Pipeline</h3>
               <span class="mono-pill pill-teal">Automation &amp; Tools</span>
             </div>
-            <p class="card-body">Python, SQLite deduplication, stack/language scoring, GitHub Actions cron scheduling, Telegram alerts.</p>
+            <p class="card-body">Python, SQLite deduplication, stack/language scoring, GitHub Actions cron scheduling,
+              Telegram alerts.</p>
             <span class="inspect-cue">[ + Inspect Architecture ]</span>
           </article>
 
-          <article class="glass-card project-card" data-category="dotnet" data-project="courier" data-skills="C#,ASP.NET Core,Entity Framework Core,SQL Server" tabindex="0" role="button">
+          <article class="glass-card project-card" data-category="dotnet" data-project="courier"
+            data-skills="C#,ASP.NET Core,Entity Framework Core,SQL Server" tabindex="0" role="button">
             <div class="card-top">
               <h3>Courier Delivery Management Web Application</h3>
               <span class="mono-pill">.NET &amp; Full-Stack</span>
@@ -654,11 +1372,15 @@
         </div>
         <div class="cards-grid">
           <article class="glass-card">
-            <div class="card-top"><h3>MCA (Master of Computer Applications)</h3><span class="mono-pill">2026</span></div>
+            <div class="card-top">
+              <h3>MCA (Master of Computer Applications)</h3><span class="mono-pill">2026</span>
+            </div>
             <p class="org">IGNOU</p>
           </article>
           <article class="glass-card">
-            <div class="card-top"><h3>BCA (Bachelor of Computer Application)</h3><span class="mono-pill">2022</span></div>
+            <div class="card-top">
+              <h3>BCA (Bachelor of Computer Application)</h3><span class="mono-pill">2022</span>
+            </div>
             <p class="org">CSJMU Kanpur</p>
           </article>
         </div>
@@ -693,11 +1415,13 @@
             </div>
             <div class="field">
               <label for="inq-msg">Message</label>
-              <textarea id="inq-msg" rows="3" required placeholder="Project scope, role details, or timeline..."></textarea>
+              <textarea id="inq-msg" rows="3" required
+                placeholder="Project scope, role details, or timeline..."></textarea>
             </div>
             <div class="hero-actions" style="margin-bottom:0;">
               <button class="btn btn-accent" type="submit">Send Inquiry</button>
-              <button id="copy-email-btn-contact" class="btn btn-outline" type="button" data-email="krishnagupta.kph.2001@gmail.com">Copy Email</button>
+              <button id="copy-email-btn-contact" class="btn btn-outline" type="button"
+                data-email="krishnagupta.kph.2001@gmail.com">Copy Email</button>
             </div>
             <p id="form-notice" class="form-notice" role="status" aria-live="polite"></p>
           </form>
@@ -718,7 +1442,8 @@
   </footer>
 
   <div id="modal-backdrop" class="modal-backdrop" hidden></div>
-  <div id="inspector-modal" class="inspector-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+  <div id="inspector-modal" class="inspector-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+    hidden>
     <div class="modal-header">
       <span id="modal-badge" class="mono-pill pill-teal"></span>
       <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">&times;</button>
@@ -730,7 +1455,8 @@
       <div id="modal-flow" class="flow-diagram"></div>
     </div>
     <div id="modal-stack" class="skill-pills"></div>
-    <a id="modal-github" class="btn btn-accent" href="https://github.com/ahamkrishnasya" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    <a id="modal-github" class="btn btn-accent" href="https://github.com/ahamkrishnasya" target="_blank"
+      rel="noopener noreferrer">View on GitHub</a>
   </div>
 
   <script>
@@ -828,7 +1554,7 @@
             document.getElementById("cursor-coords").textContent = `LAT ${baseLat.toFixed(2)}° | LON ${baseLon.toFixed(2)}°`;
           }
         })
-        .catch(() => {});
+        .catch(() => { });
 
       document.addEventListener("mousemove", (e) => {
         const px = ((e.clientX / window.innerWidth) - 0.5) * -18;
@@ -1083,4 +1809,5 @@
     });
   </script>
 </body>
+
 </html>
