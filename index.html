@@ -1165,16 +1165,6 @@
               rel="noopener noreferrer">LeetCode</a>
           </div>
 
-          <div class="quick-explore" role="group" aria-label="Quick console commands">
-            <button class="explore-chip" type="button" data-cmd="whoami">&gt; whoami</button>
-            <button class="explore-chip" type="button" data-cmd="show_impact">&gt; show_impact</button>
-            <button class="explore-chip" type="button" data-cmd="stack_flexibility">&gt; stack_flexibility</button>
-            <button class="explore-chip" type="button" data-cmd="timezone_check">&gt; timezone_check</button>
-            <button class="explore-chip" type="button" data-cmd="projects">&gt; projects</button>
-            <button class="explore-chip" type="button" data-cmd="skills">&gt; skills</button>
-            <button class="explore-chip" type="button" data-cmd="theme --random">&gt; theme --random</button>
-            <button class="explore-chip" type="button" data-cmd="sudo_hire_krishna">&gt; sudo_hire_krishna</button>
-          </div>
         </div>
 
         <div class="console-card" aria-label="Interactive Command Console">
@@ -1183,6 +1173,16 @@
               <span class="dot red"></span><span class="dot gold"></span><span class="dot teal"></span>
             </div>
             <span class="console-title">krishna@dev:~$</span>
+          </div>
+          <div class="quick-explore" style="padding: 0.75rem 1rem 0;" role="group" aria-label="Quick console commands">
+            <button class="explore-chip" type="button" data-cmd="whoami">&gt; whoami</button>
+            <button class="explore-chip" type="button" data-cmd="show_impact">&gt; show_impact</button>
+            <button class="explore-chip" type="button" data-cmd="stack_flexibility">&gt; stack_flexibility</button>
+            <button class="explore-chip" type="button" data-cmd="timezone_check">&gt; timezone_check</button>
+            <button class="explore-chip" type="button" data-cmd="projects">&gt; projects</button>
+            <button class="explore-chip" type="button" data-cmd="skills">&gt; skills</button>
+            <button class="explore-chip" type="button" data-cmd="theme --random">&gt; theme --random</button>
+            <button class="explore-chip" type="button" data-cmd="sudo_hire_krishna">&gt; sudo_hire_krishna</button>
           </div>
           <div id="console-output" class="console-output" aria-live="polite">
             <p class="cmd-line"><span class="cmd-prefix">$</span> Console ready. Click a chip or type 'help'.</p>
@@ -1661,7 +1661,7 @@
         timezone_check: { text: `Your local timezone: ${localTz}. Flexible overlap across IST, EU, and US hours.`, target: "#top" },
         projects: { text: "IBMS, PMS-Monorepo, Automated Remote Job Intelligence Pipeline, Courier Delivery App.", target: "#projects" },
         skills: { text: "Backend & .NET, Frontend & UI, Data/Cloud/DevOps, Cross-Stack & DSA.", target: "#skills" },
-        sudo_hire_krishna: { text: "🚀 Access Granted! Scrolling to Contact in 5s.", target: "#contact" },
+        sudo_hire_krishna: { text: "🚀 Access Granted! Scrolling to Contact in 3s.", target: "#contact" },
         help: { text: "Commands: whoami, show_impact, stack_flexibility, timezone_check, projects, skills, theme --random, sudo_hire_krishna, clear", target: null }
       };
       const runCmd = (raw) => {
@@ -1686,7 +1686,7 @@
         if (res && res.target) {
           scrollTimer = setTimeout(() => {
             document.querySelector(res.target)?.scrollIntoView({ behavior: "smooth" });
-          }, 5000);
+          }, 3000);
         }
       };
       document.querySelectorAll(".explore-chip").forEach((c) => {
